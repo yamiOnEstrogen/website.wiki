@@ -2,12 +2,14 @@
 
 ```bash
 
-git clone https://github.com/akenolol/akeno-website.git Website
+git clone https://github.com/akenolol/akenodev.xyz.git Website
 
 cd Website
 
 npm i
 
-npm run start
+npm run dev
 
 ```
+
+If a error occurs, edit ``./config.js`` 
